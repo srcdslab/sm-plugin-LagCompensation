@@ -120,8 +120,8 @@
 
 			"CGameRules::EndGameFrame"
 			{
-				"linux"			"49"
-				"linux64"			"49"
+				"linux"			"50"
+				"linux64"			"50"
 				"windows"		"48"
 			}
 		}
